@@ -1,0 +1,40 @@
+# GHOST — Advanced OSINT Framework
+# Python 3.8+ dependencies
+
+# Async HTTP
+aiohttp>=3.8.0
+aiohttp-socks>=0.7.0
+
+# Async DNS & utilities
+aiodns>=3.0.0
+aiosqlite>=0.17.0
+
+# Web parsing & scraping
+beautifulsoup4>=4.11.0
+requests>=2.28.0
+
+# Networking
+dnspython>=2.3.0
+tldextract>=3.4.0
+
+# Phone & geographic
+phonumbers>=8.13.0
+
+# Images & media
+Pillow>=10.0.0
+exifread>=3.0.0
+imagehash>=4.3.0
+mutagen>=1.46.0
+
+# Documents
+pypdf>=3.8.0
+python-docx>=0.8.11
+openpyxl>=3.9.0
+
+# Utilities
+python-whois>=0.9.3
+colorama>=0.4.6
+uvloop>=0.17.0
+
+# Optional: For enhanced features
+instagrapi>=2.0.0  # Instagram API wrapper (optional)

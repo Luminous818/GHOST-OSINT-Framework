@@ -1,0 +1,27 @@
+{
+  "_comment": "GHOST Configuration Template - Copy to ghost_config.json and fill in your values",
+  
+  "telegram": {
+    "token": "YOUR_TELEGRAM_BOT_TOKEN_HERE",
+    "chat_id": "YOUR_TELEGRAM_CHAT_ID_HERE",
+    "allowed_ids": []
+  },
+  
+  "api_keys": {
+    "hibp": "Have I Been Pwned API Key (optional)",
+    "dehashed_user": "Dehashed.com username (optional)",
+    "dehashed_key": "Dehashed.com API key (optional)",
+    "github": "GitHub Personal Access Token (optional)"
+  },
+  
+  "settings": {
+    "max_concurrency": 50,
+    "per_domain_concurrency": 3,
+    "timeout": 15,
+    "retry_max": 3,
+    "retry_backoff": 1.5,
+    "stealth_mode": true,
+    "stealth_delay_min": 0.05,
+    "stealth_delay_max": 0.35
+  }
+}
